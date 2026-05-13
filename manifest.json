@@ -1,0 +1,18 @@
+{
+  "name": "Kárita Calçados",
+  "short_name": "Kárita",
+  "description": "Gestão e Precificação Profissional - Kárita Calçados",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#faf7f2",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3081/3081648.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
